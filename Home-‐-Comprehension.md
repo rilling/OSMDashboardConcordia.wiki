@@ -10,12 +10,17 @@
 
 # 12. Group 
 > Directory (ies):  
+- src/main/java/de/storchp/opentracks/osmplugin/MapsActivity.java
 
-> Purpose:Test
+> Purpose:The source code assigned to the group is used to select and display different map layers.
+
+- Issue #72 involved adding the capability to change map layers, specifically satellite, normal, terrain, and hybrid. The process involved initially introducing the option in the user interface and subsequently implementing the functionality to switch between these layers.
+
+  - MapsActivity.java: `MapsActivity` extends `BaseActivity` and implements `SensorListener`, providing features for handling various map layers, UI options, and settings. It supports dynamic map type changes, asynchronous image downloads for custom layers, and integrates a `CustomImageLayer` class for rendering custom images on the map. The code manages tile caching, map configurations (offline and online), and includes various other UI functionalities for map.
 
 > Dependencies with other Groups:  
 
-
+No dependencies were found.
 
 # 14. Group 
 ## Directory (ies):  
