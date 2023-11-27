@@ -55,7 +55,7 @@ The API dashboard furnishes a range of classes and methods designed for seamless
 ## Dependencies with other Groups: 
 Trackpoint segment data (list of segment points) from TrackPoint.java is used in src/main/java/de/storchp/opentracks/osmplugin/MapsActivity.java (**Group 12**), to display the color of the polyline on the map. As part of enhancement [#67](https://github.com/rilling/OSMDashboardConcordia/issues/67), this dependency was discovered and utilized to display the legend as requested in the enhancement request. To display the legend on the map, changes were made to src/main/res/layout/map.xml(Not assigned to any group)
 
-# 12. Group 
+# 16. Group 
 
 ## Directory (ies):
 
