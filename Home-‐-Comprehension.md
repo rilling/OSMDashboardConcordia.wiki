@@ -55,5 +55,27 @@ The API dashboard furnishes a range of classes and methods designed for seamless
 ## Dependencies with other Groups: 
 Trackpoint segment data (list of segment points) from TrackPoint.java is used in src/main/java/de/storchp/opentracks/osmplugin/MapsActivity.java (**Group 12**), to display the color of the polyline on the map. As part of enhancement [#67](https://github.com/rilling/OSMDashboardConcordia/issues/67), this dependency was discovered and utilized to display the legend as requested in the enhancement request. To display the legend on the map, changes were made to src/main/res/layout/map.xml(Not assigned to any group)
 
+# 12. Group 
 
+## Directory (ies):
+
+- src/main/java/de/storchp/opentracks/osmplugin/utils
+
+## Purpose: 
+
+Collectively, these classes form a comprehensive framework for managing, displaying, and interacting with mapped routes or tracks. They handle preferences, track statistics, file operations, UI elements, and various settings related to mapping and tracking.
+
+FileItem - Represents individual items that can be selected, presumably related to files or themes.
+PreferencesUtils - Manages the application's preferences using Android's SharedPreferences. Handles a variety of settings, including map preferences, track smoothing, rendering, statistics units, etc. 
+TrackColorMode: Enumerates different track color modes (e.g., by track, by speed).
+TrackPointsDebug: Collects debugging information about track points, such as received, invalid, drawn, and paused points.
+TrackStatistics: Represents statistical information about a track or a set of tracks. Aggregates data like start time, stop time, total distance, total time, and more.
+MapItemAdapter: Handles the selection state of items using a Set<Uri>. Provides a mechanism for selecting and deselecting map items in the UI.
+MapMode: Enumerates different map modes (NORTH, DIRECTION, COMPASS).
+MapUtils: Provides a set of useful functions for handling geographical data and map-related calculations.
+
+
+## Dependencies with other Groups:  
+
+No dependencies were found.
 
