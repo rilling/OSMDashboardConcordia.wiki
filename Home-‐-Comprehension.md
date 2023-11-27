@@ -55,6 +55,27 @@ The API dashboard furnishes a range of classes and methods designed for seamless
 ## Dependencies with other Groups: 
 Trackpoint segment data (list of segment points) from TrackPoint.java is used in src/main/java/de/storchp/opentracks/osmplugin/MapsActivity.java (**Group 12**), to display the color of the polyline on the map. As part of enhancement [#67](https://github.com/rilling/OSMDashboardConcordia/issues/67), this dependency was discovered and utilized to display the legend as requested in the enhancement request. To display the legend on the map, changes were made to src/main/res/layout/map.xml(Not assigned to any group)
 
+# 15. Group 
+## Directory (ies):
+src/main/java/de/storchp/opentracks/osmplugin/
+src/main/res/values/strings.xml
+
+## Purpose: 
+Primary Task: For the given source code that presents a track travelled by the user on OpenTracks app, divide the track using pins at an user desired interval from the starting point.
+
+The main issue is divided into 6 subtask implementations. 
+1. Show distance marker on Map in the Settings Option. This added an additional feature in Configure statistics
+2. Specify at what interval the distance marker should be displayed.This displays a text box thats allows the user to enter an interger value as the distance desired by the user between 2 pins.  
+3. Adding functionalities to make markers appear on the track at the interval selected by the user.
+4. Create blue pins that pop on the map when user enables pin display.
+5. Change the visibility of distance method in MapUtils from private to public to use it in other modules. Assigned to group 16
+6. Modify the pin design by displaying the distance between the start point and the location of the pin in the blue circle.
+
+## Dependencies with other Groups: 
+
+Subtask #5 finds dependencies with group 16.
+
+
 # 16. Group 
 
 ## Directory (ies):
@@ -73,9 +94,4 @@ TrackStatistics: Represents statistical information about a track or a set of tr
 MapItemAdapter: Handles the selection state of items using a Set<Uri>. Provides a mechanism for selecting and deselecting map items in the UI.
 MapMode: Enumerates different map modes (NORTH, DIRECTION, COMPASS).
 MapUtils: Provides a set of useful functions for handling geographical data and map-related calculations.
-
-
-## Dependencies with other Groups:  
-
-No dependencies were found.
 
