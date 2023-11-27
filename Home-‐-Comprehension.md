@@ -93,3 +93,6 @@ MapItemAdapter - Handles the selection state of items using a Set<Uri>. Provides
 MapMode - Enumerates different map modes (NORTH, DIRECTION, COMPASS).
 MapUtils - Provides a set of useful functions for handling geographical data and map-related calculations.
 
+## Dependencies with other Groups:  
+
+No dependencies were found.
