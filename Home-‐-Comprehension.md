@@ -32,6 +32,19 @@ The source code assigned to the group is used to select and display different ma
 
 No dependencies were found.
 
+# 13. Group 
+## Directory (ies):
+src/main/java/de/storchp/opentracks/osmplugin/
+
+## Purpose: 
+The primary purpose of Group 13 is to address the feature request related to the absence of an option to select and display the average speed statistic on the map within the OpenTracks OSM plugin.
+
+The team addressed the absence of average speed display on the map in Issue #69 by implementing a selection option for Average Speed. Subtask #1 added entries to `strings.xml` for kilometer and mile per hour representations. Subtask #2 implemented the `AVERAGE_SPEED_KM_H` StatisticElement, enhancing statistical capabilities. Subtask #3 rectified `PreferencesUtils` to enable accurate display of average speed in miles per hour. Subtask #4 coordinated with Team 16 to add an MI/H string for imperial system users. Subtask #5 implemented separate functions for displaying speed in both systems. Subtask #6 ensured accuracy by running tests, validating the correct display of average speed in both kilometers and miles per hour. These enhancements collectively improve the user experience and inclusivity of average speed statistics in the OpenTracks OSM plugin.
+
+## Dependencies with other Groups: 
+
+Group 13 found dependencies with group 16.
+
 # 14. Group 
 ## Directory (ies):  
 src/main/java/de/storchp/opentracks/osmplugin/dashboardapi
