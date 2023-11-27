@@ -20,6 +20,8 @@
 
   - MapsActivity.java: `MapsActivity` extends `BaseActivity` and implements `SensorListener`, providing features for handling various map layers, UI options, and settings. It supports dynamic map type changes, asynchronous image downloads for custom layers, and integrates a `CustomImageLayer` class for rendering custom images on the map. The code manages tile caching, map configurations (offline and online), and includes various other UI functionalities for map.
 
+  - maps.xml: The `maps.xml` file is a crucial configuration asset in our Android application's map integration module, orchestrating the presentation and functionality of map view options available to users. This XML file structures menu items, each with unique identifiers (`android:id`) and corresponding titles (`android:title`) such as 'normal', 'hybrid', 'satellite', and 'terrain' maps, allowing seamless selection and display of various map types within the application's interface. Despite the current reliance on static maps due to initial budgetary constraints, this file's architecture strategically positions the application for future transitions to more dynamic map functionalities as development progresses. It serves as a foundation for user-friendly map interactions and potential enhancements, aligning with our application's roadmap while offering adaptability for evolving map integration needs.
+
 > Dependencies with other Groups:  
 
 No dependencies were found.
