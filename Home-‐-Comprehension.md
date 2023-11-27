@@ -10,7 +10,7 @@
 
 # 12. Group 
 > Directory (ies):  
-- src/main/java/de/storchp/opentracks/osmplugin/MapsActivity.java
+- src/main/java/de/storchp/opentracks/osmplugin/
 
 > Purpose:The source code assigned to the group is used to select and display different map layers.
 
