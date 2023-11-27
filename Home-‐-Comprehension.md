@@ -60,19 +60,18 @@ Trackpoint segment data (list of segment points) from TrackPoint.java is used in
 1. src/main/java/de/storchp/opentracks/osmplugin/  2. src/main/res/values/strings.xml
 
 ## Purpose: 
-Primary Task: For the given source code that presents a track travelled by the user on OpenTracks app, divide the track using pins at an user desired interval from the starting point.
+Primary Task: For the given source code that presents a track travelled by the user, divide the track using pins at user desired interval from the starting point.
 
 The main issue is divided into 6 subtask implementations. 
 1. Show distance marker on Map in the Settings Option. This added an additional feature in Configure statistics
-2. Specify at what interval the distance marker should be displayed.This displays a text box thats allows the user to enter an interger value as the distance desired by the user between 2 pins.  
+2. Specify at what interval the distance marker should be displayed. This displays a text box that allows the user to enter an integer value as the distance desired by the user between 2 pins.  
 3. Adding functionalities to make markers appear on the track at the interval selected by the user.
 4. Create blue pins that pop on the map when user enables pin display.
 5. Change the visibility of distance method in MapUtils from private to public to use it in other modules. Assigned to group 16
 6. Modify the pin design by displaying the distance between the start point and the location of the pin in the blue circle.
 
 ## Dependencies with other Groups: 
-
-Subtask #5 finds dependencies with group 16.
+Subtask 5 finds dependencies with group 16.
 
 
 # 16. Group 
