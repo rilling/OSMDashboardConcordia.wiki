@@ -12,7 +12,9 @@
 > Directory (ies):  
 - src/main/java/de/storchp/opentracks/osmplugin/
 
-> Purpose: The source code assigned to the group is used to select and display different map layers.
+## Purpose: 
+
+The source code assigned to the group is used to select and display different map layers.
 
 - Issue #72 involved adding the capability to change map layers, specifically satellite, normal, terrain, and hybrid. The process involved initially introducing the option in the user interface and subsequently implementing the functionality to switch between these layers.
 
