@@ -9,7 +9,9 @@
 
 
 # 12. Group 
-> Directory (ies):  
+
+## Directory (ies):
+
 - src/main/java/de/storchp/opentracks/osmplugin/
 
 ## Purpose: 
