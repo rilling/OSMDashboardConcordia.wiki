@@ -57,8 +57,7 @@ Trackpoint segment data (list of segment points) from TrackPoint.java is used in
 
 # 15. Group 
 ## Directory (ies):
-src/main/java/de/storchp/opentracks/osmplugin/
-src/main/res/values/strings.xml
+1. src/main/java/de/storchp/opentracks/osmplugin/  2. src/main/res/values/strings.xml
 
 ## Purpose: 
 Primary Task: For the given source code that presents a track travelled by the user on OpenTracks app, divide the track using pins at an user desired interval from the starting point.
