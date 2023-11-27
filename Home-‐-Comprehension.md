@@ -86,10 +86,10 @@ Collectively, these classes form a comprehensive framework for managing, display
 
 FileItem - Represents individual items that can be selected, presumably related to files or themes.
 PreferencesUtils - Manages the application's preferences using Android's SharedPreferences. Handles a variety of settings, including map preferences, track smoothing, rendering, statistics units, etc. 
-TrackColorMode: Enumerates different track color modes (e.g., by track, by speed).
-TrackPointsDebug: Collects debugging information about track points, such as received, invalid, drawn, and paused points.
-TrackStatistics: Represents statistical information about a track or a set of tracks. Aggregates data like start time, stop time, total distance, total time, and more.
-MapItemAdapter: Handles the selection state of items using a Set<Uri>. Provides a mechanism for selecting and deselecting map items in the UI.
-MapMode: Enumerates different map modes (NORTH, DIRECTION, COMPASS).
-MapUtils: Provides a set of useful functions for handling geographical data and map-related calculations.
+TrackColorMode - Enumerates different track color modes (e.g., by track, by speed).
+TrackPointsDebug - Collects debugging information about track points, such as received, invalid, drawn, and paused points.
+TrackStatistics - Represents statistical information about a track or a set of tracks. Aggregates data like start time, stop time, total distance, total time, and more.
+MapItemAdapter - Handles the selection state of items using a Set<Uri>. Provides a mechanism for selecting and deselecting map items in the UI.
+MapMode - Enumerates different map modes (NORTH, DIRECTION, COMPASS).
+MapUtils - Provides a set of useful functions for handling geographical data and map-related calculations.
 
